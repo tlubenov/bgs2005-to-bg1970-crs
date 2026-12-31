@@ -1,5 +1,13 @@
 # bgks1970 — recovering Bulgaria's unpublished "1970 system" zones from BGS2005
 
+**На български:** Библиотека на Python и инструмент за командния ред, които преобразуват координати между БГС2005 и
+четирите зони (К3, К5, К7, К9) на Координатна система 1970. Параметрите на системата никога не са публикувани, затова
+са възстановени от данни. Медианната грешка на модела с мрежа е 0,14–0,61 мм спрямо инструмента на АГКК, измерена
+върху независими точки. Подробностите по-долу са на английски.
+
+Part of the open work of [MapsLab](https://www.mapslab.io/) · Част от отворените проекти на
+[MapsLab](https://www.mapslab.io/bg/)
+
 [![status](https://img.shields.io/badge/status-stable-brightgreen)](#)
 An installable Python library and CLI that recovers Bulgaria's KS1970 Lambert
 zones (K3/K5/K7/K9) from BGS2005/CCS2005, and rebuilds every artifact in this
